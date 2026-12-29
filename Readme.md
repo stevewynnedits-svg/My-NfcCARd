@@ -1,4 +1,7 @@
 # NFC Keychain & Business Card PCB
+[FINAL IMAGES](Images/MAin.png)
+[FINAL IMAGES](Images/MAIN1.png)
+[FINAL IMAGES](Images/MAIN2.png)
 
 A battery-free, glow-up My personal NFC card  designed in KiCad. When you tap  to any NFC-enabled smartphone, the led will glow and you can porgram it to open your website or u can store small things like contact number and etc. 
 
@@ -8,6 +11,12 @@ A battery-free, glow-up My personal NFC card  designed in KiCad. When you tap  t
 2 - It have one red Glow up led in between which will glow when u tap to the NFC enabled smartphone 
 3 - It work on the 13.5 Mhz frequency to take energy via NFC 
 
+## Schematics
+
+I make the schematics in the Kicad Usinf in built symbol like NT3H2111W0FT1X , R_small , C_samll and for the antenna I  used the Antenna loop and assign with the custom made Antenna which I design myself
+
+[FINAL IMAGES](Images/Schematics.png)
+
 ## PCB Specifications
 
 | **Dimensions**  `85.60 × 54.00 mm` 
@@ -15,6 +24,10 @@ A battery-free, glow-up My personal NFC card  designed in KiCad. When you tap  t
 | **Solder Mask**  Matte Black
 | **Silkscreen**  White  
 | **Keychain Hole** | Optional `4–5 mm` cutout in a copper-free corner (keep clear of the NFC coil) |
+
+[FINAL IMAGES](Images/PCb1.png)
+[FINAL IMAGES](Images/PCb2.png)
+[FINAL IMAGES](Images/PCb3.png)
 
 ## NFC Antenna Footprint (`NFC_Coil_48x25mm`)
 
@@ -40,4 +53,4 @@ I used Ai to generate the custom silkscreen and the rest of the work is done by 
 | `C1` | 1 | 15 | ₹1.15 | \$0.0123 | \$0.18 | [Ktron](https://www.ktron.in/product/100nf-50v-ceramic-capacitor-smd-0805/) |
 | `C2` | 1 | 20 | ₹1.02 | \$0.0109 | \$0.22 | [Ktron](https://www.ktron.in/product/22pf-50v-multi-layered-ceramic-capacitor-mlcc/) |
 | `PCB` | 1 | 5 | ₹180.00 | \$1.92 | \$9.61 | [Robu](https://robu.in/product/online-pcb-manufacturing-service/) |
-| `Carabiner` | 1 | 1 | ₹190.00 | \$2.03 | \$2.03 | (https://www.amazon.in/RIANZ-Aluminum-Carabiner-Keychain-Locking/dp/B07JHP12KH/ref=sr_1_8?crid=3SHUG49XVDDHK&dib=eyJ2IjoiMSJ9.yeHzXDhnu8g5_3n9axas-aIcYz70i2IP-yPAX-ode0NHpAxSnfpCEZGwo0GROQ__q8IF9sJO64Hjm9ox4FYWr2jfIesK10vL2PdtdMU0MGFkLvBMqrJlbniQvzOu1LItbiNsUU5f72qFz-C1yK_KL3SSnTRjfcJIFAfDCSP95tLidmr6IgyVFA9kYtJb4DL4Fkl-Y2GEWt_5ugMtmbjBXYzHKGhlSK5stxw8FI5-Kb9HF7nbENT4x4tipw4QP3KUVOCA1F1CuAaQm6qXfmoTzow2hMrPZSJ6Ze4lSrQdwTU.Z-0nVsAp4mmyymXvZjWOPrAdEPrJ4twt3jgDxiIKV2w&dib_tag=se&keywords=carabiner&qid=1798566543&sprefix=carabin%2Caps%2C299&sr=8-8)
+| `Carabiner` | 1 | 1 | ₹190.00 | \$2.03 | \$2.03 | [Amazon](https://www.amazon.in/RIANZ-Aluminum-Carabiner-Keychain-Locking/dp/B07JHP12KH/ref=sr_1_8?crid=3SHUG49XVDDHK&dib=eyJ2IjoiMSJ9.yeHzXDhnu8g5_3n9axas-aIcYz70i2IP-yPAX-ode0NHpAxSnfpCEZGwo0GROQ__q8IF9sJO64Hjm9ox4FYWr2jfIesK10vL2PdtdMU0MGFkLvBMqrJlbniQvzOu1LItbiNsUU5f72qFz-C1yK_KL3SSnTRjfcJIFAfDCSP95tLidmr6IgyVFA9kYtJb4DL4Fkl-Y2GEWt_5ugMtmbjBXYzHKGhlSK5stxw8FI5-Kb9HF7nbENT4x4tipw4QP3KUVOCA1F1CuAaQm6qXfmoTzow2hMrPZSJ6Ze4lSrQdwTU.Z-0nVsAp4mmyymXvZjWOPrAdEPrJ4twt3jgDxiIKV2w&dib_tag=se&keywords=carabiner&qid=1798566543&sprefix=carabin%2Caps%2C299&sr=8-8) |
