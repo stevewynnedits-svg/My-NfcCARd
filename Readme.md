@@ -1,7 +1,7 @@
 # NFC Keychain & Business Card PCB
-[FINAL IMAGES](Images/MAin.png)
-[FINAL IMAGES](Images/MAIN1.png)
-[FINAL IMAGES](Images/MAIN2.png)
+![FINAL IMAGES](Images/MAin.png)
+![FINAL IMAGES](Images/MAIN1.png)
+![FINAL IMAGES](Images/MAIN2.png)
 
 A battery-free, glow-up My personal NFC card  designed in KiCad. When you tap  to any NFC-enabled smartphone, the led will glow and you can porgram it to open your website or u can store small things like contact number and etc. 
 
@@ -15,19 +15,18 @@ A battery-free, glow-up My personal NFC card  designed in KiCad. When you tap  t
 
 I make the schematics in the Kicad Usinf in built symbol like NT3H2111W0FT1X , R_small , C_samll and for the antenna I  used the Antenna loop and assign with the custom made Antenna which I design myself
 
-[FINAL IMAGES](Images/Schematics.png)
+![SCHEMATICS](Images/Schematics.png)
 
 ## PCB Specifications
-
 | **Dimensions**  `85.60 × 54.00 mm` 
 | **Board Thickness** recommend to 1.0 mm 
 | **Solder Mask**  Matte Black
 | **Silkscreen**  White  
 | **Keychain Hole** | Optional `4–5 mm` cutout in a copper-free corner (keep clear of the NFC coil) |
 
-[FINAL IMAGES](Images/PCb1.png)
-[FINAL IMAGES](Images/PCb2.png)
-[FINAL IMAGES](Images/PCb3.png)
+![PCB 1](Images/PCb1.png)
+![PCB 2](Images/PCb2.png)
+![PCB 3](Images/PCb3.png)
 
 ## NFC Antenna Footprint (`NFC_Coil_48x25mm`)
 
