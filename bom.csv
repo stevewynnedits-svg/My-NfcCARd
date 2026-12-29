@@ -1,0 +1,9 @@
+Ref,Description,Qty Per Card,MOQ,Unit Price (INR),Unit Price (USD),MOQ Total (USD),Vendor,Purchase Link,Notes
+U1,NXP NT3H2111W0FT1X 13.56 MHz NFC Tag IC (Energy Harvesting),1,1,180.00,1.9217,1.92,DigiKey,https://www.digikey.in/en/products/detail/nxp-usa-inc/NT3H2111W0FT1X/5872981,Core NFC IC
+D1,Red SMD LED (1.8-2.2 V Vf),1,30,0.58,0.0062,0.19,Ktron,https://www.ktron.in/product/smd-red-led-0805/,Harvested-power glow indicator
+R1,"220 Ohm, 5%, 1/8 W SMD Resistor",1,40,0.28,0.0030,0.12,Ktron,https://www.ktron.in/product/resistor-220-ohms-5-1-8w-smd-0805/,LED current-limiting resistor
+C1,"100 nF, 50 V, X7R Ceramic Capacitor",1,15,1.15,0.0123,0.18,Ktron,https://www.ktron.in/product/100nf-50v-ceramic-capacitor-smd-0805/,VOUT reservoir capacitor
+C2,"22 pF, 50 V, MLCC Ceramic Capacitor",1,20,1.02,0.0109,0.22,Ktron,https://www.ktron.in/product/22pf-50v-multi-layered-ceramic-capacitor-mlcc/,Optional (DNP) tuning cap across LA-LB
+PCB,"Custom 2-layer PCB (Matte Black mask, White silkscreen)",1,5,180.00,1.9217,9.61,Robu,https://robu.in/product/online-pcb-manufacturing-service/,Includes integrated NFC_Coil_48x25mm Net-Tie coil
+Carabiner,RIANZ Aluminum Locking Carabiner Keychain Clip,1,1,190.00,2.0285,2.03,Amazon India,https://www.amazon.in/RIANZ-Aluminum-Carabiner-Keychain-Locking/dp/B07JHP12KH/ref=sr_1_8?crid=3SHUG49XVDDHK&dib=eyJ2IjoiMSJ9.yeHzXDhnu8g5_3n9axas-aIcYz70i2IP-yPAX-ode0NHpAxSnfpCEZGwo0GROQ__q8IF9sJO64Hjm9ox4FYWr2jfIesK10vL2PdtdMU0MGFkLvBMqrJlbniQvzOu1LItbiNsUU5f72qFz-C1yK_KL3SSnTRjfcJIFAfDCSP95tLidmr6IgyVFA9kYtJb4DL4Fkl-Y2GEWt_5ugMtmbjBXYzHKGhlSK5stxw8FI5-Kb9HF7nbENT4x4tipw4QP3KUVOCA1F1CuAaQm6qXfmoTzow2hMrPZSJ6Ze4lSrQdwTU.Z-0nVsAp4mmyymXvZjWOPrAdEPrJ4twt3jgDxiIKV2w&dib_tag=se&keywords=carabiner&qid=1798566543&sprefix=carabin%2Caps%2C299&sr=8-8,Keychain mounting clip
+TOTAL,"All items incl. optional C2 (1 USD = 93.67 INR, Dec 29 2026)",,,553.03,5.90,14.27,,,Per-card sum vs. full MOQ checkout sum (excl. shipping/GST)
